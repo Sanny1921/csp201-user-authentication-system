@@ -41,7 +41,6 @@ user-authentication-system/
 │   ├── src/components/ProtectedRoute.jsx
 │   ├── src/api.js                fetch wrapper that adds the JWT
 │   └── vite.config.js            dev proxy /api -> localhost:5000
-├── screenshots/                  screenshots of the working app
 └── README.md
 ```
 
@@ -176,19 +175,6 @@ The API was run against a real MongoDB and every case below was checked with cur
 | Login on a server set to `JWT_EXPIRES_IN=5s` | 200 |
 | Same token used 7 seconds later | 401 "Session expired, please log in again" (`TOKEN_EXPIRED`) |
 
-The UI was driven in a real browser for the same flows. Screenshots are in `screenshots/`:
-
-| File | Shows |
-| --- | --- |
-| `01-signup-page.png` | Signup form |
-| `02-signup-filled.png` | Signup form filled in |
-| `03-dashboard.png` | Dashboard after signup, with user info, token times and countdown |
-| `04-no-token-401.png` | Protected route called with no token: 401 |
-| `05-forbidden-403.png` | Admin only route as a normal user: 403 |
-| `06-profile-200.png` | Protected route with the JWT: 200 |
-| `07-logout-notice.png` | After logout, back on the login page |
-| `08-token-expiry-countdown.png` | Dashboard with a token that expires in a few seconds |
-| `09-session-expired.png` | Token expired: sent back to login with a message |
 
 ## Notes and limits
 
