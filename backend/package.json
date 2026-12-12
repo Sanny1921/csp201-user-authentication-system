@@ -1,7 +1,7 @@
 {
-  "name": "csp201-user-auth-backend",
+  "name": "user-authentication-backend",
   "version": "1.0.0",
-  "description": "CSP201 Full Stack Web Development - User Authentication System (Express + MongoDB + JWT + bcrypt)",
+  "description": "Full Stack Web Development - User Authentication System (Express + MongoDB + JWT + bcrypt)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
