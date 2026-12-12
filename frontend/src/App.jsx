@@ -59,7 +59,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        CSP201 Full Stack Web Development &middot; User Authentication System &middot; React + Express + MongoDB + JWT + bcrypt
+        Full Stack Web Development &middot; User Authentication System &middot; React + Express + MongoDB + JWT + bcrypt
       </footer>
     </div>
   );
