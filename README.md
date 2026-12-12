@@ -1,6 +1,6 @@
 # User Authentication System
 
-CSP201 Full Stack Web Development assignment. A signup and login application built with React, Express and MongoDB, with passwords hashed by bcrypt and sessions handled by JSON Web Tokens.
+Full Stack Web Development assignment. A signup and login application built with React, Express and MongoDB, with passwords hashed by bcrypt and sessions handled by JSON Web Tokens.
 
 ## What it does
 
@@ -24,7 +24,7 @@ CSP201 Full Stack Web Development assignment. A signup and login application bui
 ## Project structure
 
 ```
-csp201-user-authentication-system/
+user-authentication-system/
 ├── backend/
 │   ├── config/db.js              MongoDB connection
 │   ├── controllers/              register, login, logout, me, profile, users
